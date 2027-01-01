@@ -14,6 +14,8 @@ python check_labels.py FraudData_AI_Free_Sample/data/sample_transactions.csv Fra
 
 All seven checks pass. Now copy one line of the label file, paste it at the end and run it again: two checks fail and the exit code is 1.
 
+Testing fraud rules too? [10 payment-fraud QA rules](fraud-rules/README.md) list the exact transactions each rule should match in the same sample.
+
 ## Use it on your own files
 
 ```
